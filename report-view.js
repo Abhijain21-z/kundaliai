@@ -387,7 +387,13 @@ window.KAI = window.KAI || {};
       const act = e.target.closest('[data-act]');
       if (act) {
         if (act.dataset.act === 'share') window.KAI.shareReading(state.reading);
-        if (act.dataset.act === 'print') window.print();
+        if (act.dataset.act === 'print') {
+          if (window.AndroidPrint && typeof window.AndroidPrint.printPage === 'function') {
+            window.AndroidPrint.printPage();
+          } else {
+            window.print();
+          }
+        }
         if (act.dataset.act === 'new') window.KAI.newReading();
       }
     });
