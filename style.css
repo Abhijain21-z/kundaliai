@@ -334,7 +334,10 @@ select.input{background-image:linear-gradient(45deg,transparent 50%,#a99cc4 50%)
 .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
 .check{display:flex;gap:9px;align-items:flex-start;font-family:var(--hl);font-size:12px;color:#bdb0d6;line-height:1.6;cursor:pointer}
-.check input{margin-top:3px;width:16px;height:16px;accent-color:#f5c242;flex-shrink:0}
+.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0;-webkit-appearance:none;appearance:none;border:1px solid rgba(245,194,66,.55);border-radius:5px;background:rgba(255,255,255,.05);cursor:pointer;transition:background .15s,border-color .15s,box-shadow .15s}
+.check input:hover{border-color:rgba(245,194,66,.85)}
+.check input:checked{background:#f5c242 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.4 8.4l3 3 6.2-6.6' fill='none' stroke='%23201033' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/13px 13px no-repeat;border-color:#f5c242;box-shadow:0 0 0 3px rgba(245,194,66,.14)}
+.check input:focus-visible{outline:2px solid rgba(245,194,66,.7);outline-offset:2px}
 .consent{font-size:11.5px;color:#9c8fb8}
 .err{color:#fca5a5;font-size:11px;font-family:var(--hl);min-height:0;margin:0}
 .suggest{position:absolute;top:calc(100% - 18px);left:0;right:0;z-index:30;background:linear-gradient(160deg,#1c1038,#0d0620);border:1px solid var(--gold-line);border-radius:14px;overflow:auto;max-height:250px;box-shadow:var(--shadow);padding:5px}
