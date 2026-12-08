@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>कुंडली AI — मुफ़्त जन्म कुंडली, राशि, नक्षत्र व 12 भाव विश्लेषण</title>
+<meta name="description" content="जन्म तिथि, समय, स्थान भरें — लग्न, राशि, नक्षत्र, ग्रह-दशा, 12 क्षेत्रों का स्कोर और 5 का पूरा विश्लेषण। बिल्कुल मुफ़्त, बिना साइनअप।" />
+<meta name="robots" content="index,follow,max-image-preview:large" />
+<meta name="author" content="Kundali AI" />
+<meta name="theme-color" content="#0b0618" />
+<link rel="canonical" href="https://abhijain21-z.github.io/kundaliai/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="कुंडली AI" />
+<meta property="og:locale" content="hi_IN" />
+<meta property="og:url" content="https://abhijain21-z.github.io/kundaliai/" />
+<meta property="og:title" content="कुंडली AI — आपकी जन्म कुंडली, पूरा जीवन का नक्शा, मुफ़्त" />
+<meta property="og:description" content="लग्न, राशि, नक्षत्र, ग्रह-दशा, 12 क्षेत्रों का स्कोर और 5 का पूरा हिंदी विश्लेषण — बिना साइनअप।" />
+<meta property="og:image" content="https://abhijain21-z.github.io/kundaliai/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="कुंडली AI — मुफ़्त जन्म कुंडली, 12 क्षेत्रों का स्कोर और हिंदी विश्लेषण" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="कुंडली AI — मुफ़्त जन्म कुंडली, पूरा जीवन का नक्शा" />
+<meta name="twitter:description" content="लग्न, राशि, नक्षत्र, ग्रह-दशा, 12 जीवन-क्षेत्रों का स्कोर — और 5 प्रमुख क्षेत्रों का पूरा हिंदी विश्लेषण।" />
+<meta name="twitter:image" content="https://abhijain21-z.github.io/kundaliai/og.png" />
+<link rel="icon" href="icon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="stylesheet" href="fonts.css" />
+<link rel="stylesheet" href="style.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://abhijain21-z.github.io/kundaliai/#website",
+      "url": "https://abhijain21-z.github.io/kundaliai/",
+      "name": "कुंडली AI",
+      "inLanguage": "hi-IN",
+      "description": "मुफ़्त जन्म कुंडली, राशि, नक्षत्र, ग्रह-दशा और 12 जीवन-क्षेत्रों का स्कोर — 5 क्षेत्रों का पूरा हिंदी विश्लेषण।"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://abhijain21-z.github.io/kundaliai/#app",
+      "name": "कुंडली AI",
+      "url": "https://abhijain21-z.github.io/kundaliai/",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "hi-IN",
+      "description": "जन्म तिथि, समय और स्थान से लग्न, राशि, नक्षत्र, पंचांग, विंशोत्तरी दशा और 12 भाव विश्लेषण।",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://abhijain21-z.github.io/kundaliai/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "क्या कुंडली बनाना वाकई फ्री है?",
+          "acceptedAnswer": { "@type": "Answer", "text": "हाँ। लग्न, राशि, नक्षत्र, कुंडली चक्र, पंचांग, ग्रह-स्थिति, अतीत-पुष्टि और दशा टाइमलाइन सब कुछ निःशुल्क है। वैकल्पिक प्रीमियम प्रीव्यू में 12 जीवन-क्षेत्रों का गहरा विश्लेषण और 5 वर्ष का रोडमैप जुड़ता है।" }
+        },
+        {
+          "@type": "Question",
+          "name": "जन्म समय नहीं पता तो क्या करें?",
+          "acceptedAnswer": { "@type": "Answer", "text": "“मुझे जन्म समय नहीं पता” चुनें — दोपहर 12:00 से गणना होगी। चंद्र राशि और नक्षत्र लगभग सही आएँगे, पर लग्न और भाव कुछ बदल सकते हैं।" }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या मेरा डेटा सर्वर पर जाता है?",
+          "acceptedAnswer": { "@type": "Answer", "text": "नहीं। पूरी गणना आपके डिवाइस पर होती है। रिपोर्ट सिर्फ़ आपके लोकल स्टोरेज में सहेजी जाती है; शेयर लिंक बनाने पर जन्म विवरण लिंक में एन्कोड होता है।" }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या यह भविष्य सटीक बताता है?",
+          "acceptedAnswer": { "@type": "Answer", "text": "नहीं। ज्योतिष भविष्य, स्वास्थ्य, विवाह या धन की वैज्ञानिक रूप से सिद्ध भविष्यवाणी नहीं है। रिपोर्ट पारंपरिक नियमों और कुंडली के संकेतों को सरल भाषा में समझाने का ज़रिया है — मनोरंजन के लिए।" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">मुख्य सामग्री पर जाएँ</a>
+<div class="stars" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="#home" data-view="home" aria-label="कुंडली AI होम">
+      <span class="brand-mark">ॐ</span>
+      <span class="brand-text">कुंडली <em>AI</em></span>
+    </a>
+    <nav class="nav" id="mainNav" aria-label="मुख्य मेन्यू">
+      <a href="#home" data-view="home" class="active">होम</a>
+      <a href="#kundali" data-view="kundali">मेरी कुंडली</a>
+      <a href="#rashifal" data-view="rashifal">राशिफल</a>
+      <a href="#pricing">मूल्य</a>
+      <a href="#faq">प्रश्न</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#kundali" data-view="kundali" class="btn btn-gold btn-sm no-print">निःशुल्क कुंडली</a>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="मेन्यू खोलें" aria-expanded="false" aria-controls="mainNav"><span aria-hidden="true">☰</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HOME ================= -->
+  <section id="view-home" class="view">
+    <div class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">✦ 100% मुफ़्त · वैदिक गणना</p>
+          <h1 class="hero-title">
+            आपकी जन्म कुंडली,<br />
+            <span class="gold-text">पूरा जीवन का नक्शा</span>
+          </h1>
+          <p class="hero-sub">
+            जन्म तिथि, समय और स्थान भरें — 2 मिनट में पाएं <strong>लग्न, राशि, नक्षत्र, ग्रह-दशा</strong>
+            और <strong>12 जीवन-क्षेत्रों का स्कोर</strong>। साथ में <strong>व्यक्तित्व का गहरा नक्शा, 5 क्षेत्रों का
+            पूरा विश्लेषण, अतीत के 3 कालखंड और अगले 3 दशा-चरण</strong> — बिना साइनअप, बिना शुल्क।
+          </p>
+          <div class="hero-cta">
+            <a href="#kundali" data-view="kundali" class="btn btn-gold btn-lg">निःशुल्क कुंडली बनाएं <span aria-hidden="true">→</span></a>
+            <a href="#rashifal" data-view="rashifal" class="btn btn-ghost btn-lg">आज का राशिफल</a>
+          </div>
+          <div class="trust-row">
+            <span class="pill pill-green">१००% निःशुल्क — कोई कार्ड नहीं</span>
+            <span class="pill pill-gold">गणना आपके डिवाइस में · 2 मिनट में रिपोर्ट</span>
+            <span class="pill">मनोरंजन एवं आत्म-चिंतन हेतु</span>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="hero-stage">
+            <div class="stage-head">
+              <span class="stage-live"><i></i> लाइव निर्माण</span>
+              <span class="stage-badge">3D · नमूना कुंडली</span>
+            </div>
+            <div class="stage-canvas-wrap">
+              <canvas id="kundaliCanvas" aria-hidden="true"></canvas>
+              <div class="stage-vignette" aria-hidden="true"></div>
+              <div class="stage-scan" aria-hidden="true"></div>
+              <span class="stage-corner tl" aria-hidden="true"></span>
+              <span class="stage-corner tr" aria-hidden="true"></span>
+              <span class="stage-corner bl" aria-hidden="true"></span>
+              <span class="stage-corner br" aria-hidden="true"></span>
+              <div class="stage-status" aria-hidden="true"><span class="stage-dot"></span><span id="stageStatus">रेखाएँ बन रही हैं…</span></div>
+            </div>
+            <div class="stage-foot" aria-hidden="true">
+              <span><b>लग्न</b> वृषभ</span><i></i>
+              <span><b>नक्षत्र</b> रोहिणी</span><i></i>
+              <span><b>दशा</b> शुक्र</span>
+            </div>
+          </div>
+          <div class="hero-caption">नमूना कुंडली — लाइव बनती हुई · ध्वनि रहित</div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="stat-row">
+          <div class="stat"><strong>१२</strong><span>भाव</span></div>
+          <div class="stat"><strong>२७</strong><span>नक्षत्र</span></div>
+          <div class="stat"><strong>९</strong><span>ग्रह</span></div>
+          <div class="stat"><strong>१००%</strong><span>निःशुल्क</span></div>
+        </div>
+      </div>
+      <div class="zodiac-rail" aria-hidden="true">
+        <div class="zodiac-track">
+          <span>♈</span><span>♉</span><span>♊</span><span>♋</span><span>♌</span><span>♍</span>
+          <span>♎</span><span>♏</span><span>♐</span><span>♑</span><span>♒</span><span>♓</span>
+          <span>♈</span><span>♉</span><span>♊</span><span>♋</span><span>♌</span><span>♍</span>
+          <span>♎</span><span>♏</span><span>♐</span><span>♑</span><span>♒</span><span>♓</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section container" id="bhav">
+      <div class="section-head">
+        <p class="eyebrow">✦ कुंडली ज्ञान</p>
+        <h2>कुंडली के 12 भाव क्या बताते हैं?</h2>
+        <p class="section-sub">हर भाव जीवन के एक क्षेत्र का द्वार है। नीचे किसी भी भाव पर टैप करें और जानें वह आपके बारे में क्या कहता है।</p>
+      </div>
+      <div class="bhav-grid" id="bhavGrid"></div>
+    </section>
+
+    <section class="section container">
+      <div class="section-head">
+        <h2>सिर्फ़ तीन कदम — कुंडली तैयार</h2>
+        <p class="section-sub">कोई फॉर्म-भराई का झंझट नहीं। बस जन्म विवरण, और रिपोर्ट सामने।</p>
+      </div>
+      <div class="steps">
+        <div class="step-card glass">
+          <span class="step-no">१</span>
+          <h3>जन्म विवरण भरें</h3>
+          <p>नाम, जन्म तिथि, समय और स्थान। समय न पता हो तो दोपहर 12:00 मान लें।</p>
+        </div>
+        <div class="step-card glass">
+          <span class="step-no">२</span>
+          <h3>ग्रह-गणना होती है</h3>
+          <p>लग्न, राशि, नक्षत्र, नवग्रह और विंशोत्तरी दशा — सब आपके डिवाइस पर गणना होती है।</p>
+        </div>
+        <div class="step-card glass">
+          <span class="step-no">३</span>
+          <h3>रिपोर्ट पढ़ें</h3>
+          <p>व्यक्तित्व का गहरा नक्शा, अतीत के 3 कालखंड, 12 जीवन-क्षेत्र और अगले 3 दशा-चरण — हिंदी में, तुरंत।</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-head">
+        <h2>ऐसी दिखती है आपकी कुंडली</h2>
+        <p class="section-sub">यह एक नमूना रिपोर्ट है। आपकी असली कुंडली आपके जन्म विवरण से बनेगी।</p>
+      </div>
+      <div class="teaser glass-strong">
+        <div class="teaser-chart" id="sampleChart"></div>
+        <div class="teaser-body">
+          <div class="chip-row">
+            <span class="chip gold">लग्न · मीन</span>
+            <span class="chip">राशि · कर्क</span>
+            <span class="chip">नक्षत्र · अश्लेषा</span>
+            <span class="chip">दशा · शुक्र</span>
+          </div>
+          <h3>“आपका मन गहरा है — लोग आपको आसानी से नहीं पढ़ पाते।”</h3>
+          <p class="teaser-note">नमूना अंतर्दृष्टि — आपकी असली रिपोर्ट आपके ग्रहों से बनेगी।</p>
+          <div class="teaser-lines">
+            <div class="teaser-line"><span>करियर व प्रतिष्ठा</span><span class="bar"><i style="width:78%"></i></span><b>78%</b></div>
+            <div class="teaser-line"><span>धन व संपत्ति</span><span class="bar"><i style="width:68%"></i></span><b>68%</b></div>
+            <div class="teaser-line"><span>प्रेम व विवाह</span><span class="bar"><i style="width:84%"></i></span><b>84%</b></div>
+          </div>
+          <ul class="teaser-list">
+            <li>व्यक्तित्व का गहरा नक्शा — ताकत, छिपी चुनौती और अभी का अवसर</li>
+            <li>अतीत के 3 प्रमुख कालखंड — मिलान करें</li>
+            <li>5 क्षेत्रों का पूरा विश्लेषण, 7 की झलक</li>
+            <li>अगले 3 दशा-चरण — कब क्या बदलेगा</li>
+          </ul>
+          <a href="#kundali" data-view="kundali" class="btn btn-gold">अपनी रिपोर्ट देखें →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-head">
+        <h2>एक कुंडली, बारह जवाब</h2>
+        <p class="section-sub">करियर, धन, रिश्ते, स्वास्थ्य और आगे की दिशा — हर क्षेत्र का अपना संकेत।</p>
+      </div>
+      <div class="life-grid" id="homeLifeGrid"></div>
+    </section>
+
+    <section class="section container">
+      <div class="section-head">
+        <h2>अपनी राशि चुनें, आज का हाल जानें</h2>
+        <p class="section-sub">दैनिक, साप्ताहिक और मासिक — हर राशि के लिए अलग पाठ।</p>
+      </div>
+      <div class="rashi-grid compact" id="homeRashiGrid"></div>
+      <div class="center mt-24"><a href="#rashifal" data-view="rashifal" class="btn btn-ghost">पूरा राशिफल देखें →</a></div>
+    </section>
+
+    <section class="section container" id="pricing">
+      <div class="section-head">
+        <p class="eyebrow">✦ मूल्य</p>
+        <h2>मुफ़्त में पूरा आधार, प्रीमियम में गहराई</h2>
+        <p class="section-sub">जो आप देखते हैं — व्यक्तित्व का नक्शा, अतीत की पुष्टि, 5 प्रमुख क्षेत्र, 12 का स्कोर और अगले 3 दशा-चरण — हमेशा निःशुल्क। प्रीमियम में शेष 7 क्षेत्र, उपाय और 5 वर्ष का रोडमैप जुड़ता है।</p>
+      </div>
+      <div class="price-grid">
+        <div class="price-card glass">
+          <div class="price-top"><h3>निःशुल्क</h3><p class="price">₹0 <small>सदा · कोई कार्ड नहीं</small></p></div>
+          <ul class="check-list">
+            <li>व्यक्तित्व का गहरा नक्शा — ताकत, चुनौती, अभी का अवसर</li>
+            <li>अतीत के 3 प्रमुख कालखंड + 6 पुष्टि-बिंदु</li>
+            <li>5 प्रमुख जीवन-क्षेत्रों का पूरा विश्लेषण</li>
+            <li>12 क्षेत्रों का स्कोर-नक्शा + 7 की झलक</li>
+            <li>अगले 3 दशा-चरण + पूरी महादशा टाइमलाइन</li>
+            <li>लग्न, राशि, नक्षत्र, पंचांग, नवग्रह व कुंडली चक्र</li>
+          </ul>
+          <a href="#kundali" data-view="kundali" class="btn btn-ghost btn-block">निःशुल्क शुरू करें</a>
+        </div>
+        <div class="price-card glass-strong price-featured">
+          <span class="price-badge">✦ लॉन्च प्रीव्यू</span>
+          <div class="price-top"><h3>प्रीमियम रिपोर्ट</h3><p class="price">निःशुल्क <small>लॉन्च प्रीव्यू · कोई भुगतान नहीं</small></p></div>
+          <ul class="check-list">
+            <li>शेष 7 जीवन-क्षेत्रों का गहरा विश्लेषण</li>
+            <li>हर क्षेत्र का व्यक्तिगत उपाय और सही समय</li>
+            <li>5 वर्ष का दशा-आधारित रोडमैप</li>
+            <li>रत्न, मंत्र, दान और शुभ रंग</li>
+            <li>प्रिंट / PDF रिपोर्ट</li>
+            <li>प्रीव्यू में इस डिवाइस पर तुरंत अनलॉक</li>
+          </ul>
+          <button class="btn btn-gold btn-block" type="button" data-open-premium>प्रीमियम प्रीव्यू देखें</button>
+        </div>
+      </div>
+      <p class="fine-print">अभी भुगतान गेटवे जुड़ रहा है — तब तक प्रीमियम सामग्री एक ईमानदार प्रीव्यू के रूप में इस डिवाइस पर खुलती है; कोई असली पेमेंट नहीं ली जाती। राशिफल व कुंडली विश्लेषण मनोरंजन के लिए है और किसी भी निर्णय का आधार नहीं होना चाहिए।</p>
+    </section>
+
+    <section class="section container" id="trust">
+      <div class="section-head">
+        <p class="eyebrow">✦ पारदर्शिता</p>
+        <h2>भरोसा दावों से नहीं, तरीके से बनता है</h2>
+        <p class="section-sub">कोई नकली समीक्षा नहीं। यहाँ साफ़ है कि हम क्या गणना करते हैं, डेटा कहाँ रहता है और कहाँ हमारी सीमा है।</p>
+      </div>
+      <div class="trust-grid">
+        <article class="trust-card glass">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><ellipse cx="12" cy="12" rx="10" ry="4.4" transform="rotate(-24 12 12)"/><circle cx="19.2" cy="6.3" r="1.4" fill="currentColor" stroke="none"/></svg>
+          </span>
+          <h3>वास्तविक खगोलीय गणना</h3>
+          <p>सूर्य, चंद्र और नवग्रह की स्थिति लाहिरी अयनांश से निकलती है। जन्म तिथि, समय या स्थान बदलते ही परिणाम बदलता है — कोई तैयार टेम्पलेट नहीं।</p>
+        </article>
+        <article class="trust-card glass">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5.5c0 4.4-2.9 7.6-7 9.5-4.1-1.9-7-5.1-7-9.5V6l7-3z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg>
+          </span>
+          <h3>डेटा आपके डिवाइस पर</h3>
+          <p>जन्म विवरण किसी सर्वर पर नहीं भेजा जाता। रिपोर्ट लोकल स्टोरेज में रहती है; शेयर लिंक में सिर्फ़ वही विवरण होता है जो आप स्वयं भेजते हैं।</p>
+        </article>
+        <article class="trust-card glass">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M7 7h7.5a3 3 0 010 6H7l6 7"/><path d="M5 4h14"/></svg>
+          </span>
+          <h3>ईमानदार सीमा</h3>
+          <p>ज्योतिष भविष्य, स्वास्थ्य, विवाह या धन की वैज्ञानिक भविष्यवाणी नहीं है। रिपोर्ट पारंपरिक नियमों को सरल भाषा में समझाती है — मनोरंजन के लिए, निर्णय के लिए नहीं।</p>
+        </article>
+        <article class="trust-card glass">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.3l-7.3 7.3a2 2 0 01-2.8 0L3.3 13.4a2 2 0 01-.6-1.4V5a2 2 0 012-2h7a2 2 0 011.4.6l7.5 7.5a2 2 0 010 2.8z"/><circle cx="7.6" cy="7.6" r="1.4"/></svg>
+          </span>
+          <h3>साफ़ कीमत</h3>
+          <p>मूल रिपोर्ट हमेशा मुफ़्त। प्रीमियम वैकल्पिक है, एक बार का भुगतान है और अपने-आप रिन्यू नहीं होता। भुगतान गेटवे जुड़ने तक प्रीव्यू मोड चालू है।</p>
+        </article>
+      </div>
+      <div class="method-strip glass" aria-label="रिपोर्ट कैसे बनती है">
+        <div class="method-step"><b>१</b><span>जन्म विवरण</span><small>तिथि · समय · स्थान</small></div>
+        <div class="method-step"><b>२</b><span>ग्रह-गणना</span><small>लाहिरी अयनांश</small></div>
+        <div class="method-step"><b>३</b><span>नियम-आधारित पाठ</span><small>भाव · दशा · नक्षत्र</small></div>
+        <div class="method-step"><b>४</b><span>आपकी रिपोर्ट</span><small>हिंदी में, तुरंत</small></div>
+      </div>
+    </section>
+
+    <section class="section container" id="faq">
+      <div class="section-head"><h2>आपके सवाल</h2><p class="section-sub">जो सबसे ज़्यादा पूछा जाता है — सीधा जवाब, बिना घुमाए।</p></div>
+      <div class="faq-list" id="faqList"></div>
+    </section>
+
+    <section class="section container">
+      <div class="final-cta glass-strong">
+        <span class="cta-wheel" aria-hidden="true">ॐ</span>
+        <h2>आपकी कुंडली में क्या लिखा है?</h2>
+        <p>2 मिनट में जानें — व्यक्तित्व, अतीत के कालखंड, 12 जीवन-क्षेत्र और अगले 3 दशा-चरण।</p>
+        <a href="#kundali" data-view="kundali" class="btn btn-gold btn-lg">अभी निःशुल्क कुंडली बनाएं →</a>
+        <p class="fine-print">18+ · मनोरंजन हेतु · आपका डेटा आपके डिवाइस पर ही रहता है</p>
+      </div>
+    </section>
+  </section>
+
+  <!-- ================= KUNDALI ================= -->
+  <section id="view-kundali" class="view" hidden>
+    <div class="container page-head">
+      <p class="eyebrow">✦ जन्म कुंडली</p>
+      <h1>अपनी कुंडली बनाएं</h1>
+      <p>जन्म विवरण भरें — गणना आपके डिवाइस पर होती है, कोई डेटा सर्वर पर नहीं जाता।</p>
+    </div>
+
+    <div class="container" id="formWrap">
+      <form id="kundaliForm" class="form-grid" novalidate>
+        <div class="glass-strong form-card">
+          <div class="field">
+            <label for="name">आपका नाम</label>
+            <input class="input" id="name" name="name" type="text" placeholder="जैसे: राहुल वर्मा" autocomplete="name" required />
+            <p class="err" data-err="name"></p>
+          </div>
+          <div class="two">
+            <div class="field">
+              <label for="dob">जन्म तिथि</label>
+              <input class="input" id="dob" name="dob" type="date" min="1900-01-01" max="2100-12-31" required />
+              <p class="err" data-err="dob"></p>
+            </div>
+            <div class="field">
+              <label for="tob">जन्म समय</label>
+              <input class="input" id="tob" name="tob" type="time" value="06:30" />
+              <p class="err" data-err="tob"></p>
+            </div>
+          </div>
+          <label class="check"><input type="checkbox" id="unknownTime" /> मुझे जन्म समय नहीं पता (दोपहर 12:00 मानें)</label>
+
+          <div class="field place-field">
+            <label for="place">जन्म स्थान <span class="hint">(शहर चुनें या नाम लिखें)</span></label>
+            <input class="input" id="place" name="place" type="text" placeholder="जैसे: इंदौर" autocomplete="off" />
+            <div class="suggest" id="citySuggest" hidden></div>
+            <p class="err" data-err="place"></p>
+            <button type="button" class="link-btn" id="manualToggle">निर्देशांक स्वयं दर्ज करें</button>
+            <div class="manual" id="manualFields" hidden>
+              <div class="three">
+                <div><label for="lat">अक्षांश</label><input class="input" id="lat" type="number" step="0.0001" placeholder="22.72" /></div>
+                <div><label for="lng">देशांतर</label><input class="input" id="lng" type="number" step="0.0001" placeholder="75.86" /></div>
+                <div><label for="tz">UTC±</label><input class="input" id="tz" type="number" step="0.25" value="5.5" placeholder="5.5" /></div>
+              </div>
+            </div>
+            <p class="coords" id="coordsNote" hidden></p>
+          </div>
+
+          <div class="two">
+            <div class="field">
+              <label for="gender">लिंग <span class="hint">(वैकल्पिक)</span></label>
+              <select class="input" id="gender">
+                <option value="">बताना नहीं चाहते</option>
+                <option value="male">पुरुष</option>
+                <option value="female">महिला</option>
+                <option value="other">अन्य</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="marital">वैवाहिक स्थिति <span class="hint">(वैकल्पिक)</span></label>
+              <select class="input" id="marital">
+                <option value="">बताना नहीं चाहते</option>
+                <option value="single">अविवाहित</option>
+                <option value="married">विवाहित</option>
+                <option value="engaged">सगाई / रिश्ता</option>
+                <option value="other">अन्य</option>
+              </select>
+            </div>
+          </div>
+
+          <label class="check consent"><input type="checkbox" id="consent" checked /> मैं 18 वर्ष या अधिक हूँ और समझता/समझती हूँ कि यह रिपोर्ट मनोरंजन के लिए है, विज्ञान नहीं।</label>
+          <p class="err" data-err="consent"></p>
+
+          <button type="submit" class="btn btn-gold btn-lg btn-block" id="submitBtn">✦ मेरी कुंडली बनाएं</button>
+          <p class="form-note">आपका जन्म विवरण सर्वर पर नहीं भेजा जाता — सारी गणना इसी डिवाइस पर होती है।</p>
+        </div>
+
+        <aside class="form-side">
+          <div class="glass side-card">
+            <h3>रिपोर्ट में क्या मिलेगा</h3>
+            <ul class="tick-list">
+              <li>व्यक्तित्व का गहरा नक्शा — ताकत, चुनौती, अवसर</li>
+              <li>अतीत के 3 प्रमुख कालखंड + 6 पुष्टि-बिंदु</li>
+              <li>5 प्रमुख क्षेत्रों का पूरा विश्लेषण</li>
+              <li>12 क्षेत्रों का स्कोर-नक्शा</li>
+              <li>अगले 3 दशा-चरण + महादशा टाइमलाइन</li>
+              <li>लग्न, राशि, नक्षत्र, पंचांग व कुंडली चक्र</li>
+            </ul>
+          </div>
+          <div class="glass side-card side-tip">
+            <h3>सटीकता के लिए</h3>
+            <p>जन्म समय जितना सही होगा, लग्न और भाव उतने सटीक बनेंगे। समय न पता हो तो “समय नहीं पता” चुनें — राशि और नक्षत्र फिर भी सही रहेंगे।</p>
+          </div>
+        </aside>
+      </form>
+    </div>
+
+    <div class="container" id="processing" hidden>
+      <div class="processing glass-strong">
+        <div class="proc-ring"><span id="procPct">0%</span></div>
+        <h2>आपकी कुंडली बन रही है…</h2>
+        <p>जन्म विवरण सत्यापित हो रहा है और ग्रह-स्थिति की गणना हो रही है।</p>
+        <div class="proc-steps" id="procSteps">
+          <div class="proc-step"><i>✓</i> जन्म विवरण सत्यापित हो रहा है</div>
+          <div class="proc-step"><i>✓</i> सूर्य, चंद्र व नवग्रह की गणना</div>
+          <div class="proc-step"><i>✓</i> लग्न, राशि व नक्षत्र की खोज</div>
+          <div class="proc-step"><i>✓</i> विंशोत्तरी दशा व पंचांग</div>
+          <div class="proc-step"><i>✓</i> आपकी विस्तृत रिपोर्ट लिखी जा रही है</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container report-wrap" id="report" hidden></div>
+  </section>
+
+  <!-- ================= RASHIFAL ================= -->
+  <section id="view-rashifal" class="view" hidden>
+    <div class="container page-head">
+      <p class="eyebrow">✦ आज का राशिफल</p>
+      <h1>आज, कल और इस हफ्ते का राशिफल</h1>
+      <p>अपनी राशि चुनें और पढ़ें — बिल्कुल निःशुल्क। <span id="rashifalDate"></span></p>
+    </div>
+    <div class="container">
+      <div class="rashi-grid" id="rashiGrid"></div>
+      <div id="rashifalPanel" class="rashifal-panel glass-strong" hidden></div>
+      <div class="panchang-card glass" id="panchangCard"></div>
+      <p class="fine-print center">राशिफल मनोरंजन के लिए है। कोई बड़ा निर्णय सिर्फ़ राशिफल के आधार पर न लें।</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="#home" data-view="home"><span class="brand-mark">ॐ</span><span class="brand-text">कुंडली <em>AI</em></span></a>
+      <p class="footer-note">जन्म कुंडली, ग्रह-दशा और राशिफल — हिंदी में, निःशुल्क। सारी गणना आपके डिवाइस पर होती है।</p>
+      <p class="footer-badge">लाहिरी अयनांश · बिना साइनअप · बिना ट्रैकिंग</p>
+    </div>
+    <div>
+      <h4>तुरंत लिंक</h4>
+      <a href="#kundali" data-view="kundali">कुंडली बनाएं</a>
+      <a href="#rashifal" data-view="rashifal">राशिफल</a>
+      <a href="#pricing">मूल्य</a>
+      <a href="#trust">भरोसा व तरीका</a>
+      <a href="#faq">सामान्य प्रश्न</a>
+    </div>
+    <div>
+      <h4>जानकारी</h4>
+      <a href="about.html">हमारे बारे में</a>
+      <a href="privacy.html">प्राइवेसी</a>
+      <a href="terms.html">नियम</a>
+      <a href="disclaimer.html">डिस्क्लेमर</a>
+    </div>
+  </div>
+  <div class="container disclaimer">
+    <strong>ज़रूरी बात:</strong> यह रिपोर्ट पारंपरिक वैदिक ज्योतिष के नियमों और खगोलीय गणना पर आधारित है। ज्योतिष भविष्य, स्वास्थ्य, विवाह या धन की वैज्ञानिक रूप से सिद्ध भविष्यवाणी नहीं है। यह मनोरंजन के लिए है — चिकित्सकीय, कानूनी या वित्तीय निर्णय इसके आधार पर न लें। 18 वर्ष से कम उम्र के लोग अभिभावक की सहमति से ही उपयोग करें।
+    <span><strong>प्राइवेसी:</strong> आपका जन्म विवरण और रिपोर्ट किसी सर्वर पर नहीं भेजी जाती। पूरा विवरण <a href="privacy.html">प्राइवेसी पेज</a> पर है।</span>
+  </div>
+  <div class="container copyright">© <span id="year"></span> कुंडली AI · सभी अधिकार सुरक्षित · मनोरंजन हेतु</div>
+</footer>
+
+<!-- Premium preview modal -->
+<div class="modal" id="premiumModal" hidden>
+  <div class="modal-backdrop" data-close-modal></div>
+  <div class="modal-card glass-strong" role="dialog" aria-modal="true" aria-labelledby="premiumTitle" aria-describedby="premiumDesc">
+    <button class="modal-close" type="button" data-close-modal aria-label="बंद करें"><span aria-hidden="true">✕</span></button>
+    <p class="eyebrow">✦ प्रीमियम प्रीव्यू</p>
+    <h2 id="premiumTitle">पूरी कुंडली — प्रीमियम प्रीव्यू</h2>
+    <p class="modal-sub" id="premiumDesc">इस संस्करण में निःशुल्क · कोई भुगतान नहीं · इसी कुंडली के लिए स्थायी अनलॉक</p>
+    <ul class="check-list">
+      <li>12 जीवन-क्षेत्रों का विस्तृत विश्लेषण</li>
+      <li>5 वर्ष का दशा-आधारित रोडमैप</li>
+      <li>ग्रह-अनुसार उपाय, रत्न व मंत्र</li>
+      <li>प्रिंट / PDF रिपोर्ट</li>
+    </ul>
+    <button class="btn btn-gold btn-block btn-lg" id="unlockBtn" type="button">प्रीव्यू अनलॉक करें</button>
+    <p class="fine-print">भुगतान गेटवे अभी जुड़ रहा है — इसलिए अभी कोई असली पेमेंट नहीं ली जाती। यह प्रीव्यू सिर्फ़ इस डिवाइस पर सहेजा जाता है। पूरी जानकारी <a href="terms.html">नियम</a> में।</p>
+  </div>
+</div>
+
+<div class="mobile-cta no-print" id="mobileCta" hidden>
+  <div class="mobile-cta-text"><b>मुफ़्त कुंडली</b><span>2 मिनट · बिना साइनअप</span></div>
+  <a href="#kundali" data-view="kundali" class="btn btn-gold">अभी बनाएं →</a>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="data.js"></script>
+<script src="cities.js"></script>
+<script src="astro.js"></script>
+<script src="report.js"></script>
+<script src="chart.js"></script>
+<script src="rashifal.js"></script>
+<script src="hero-kundali.js"></script>
+<script src="home.js"></script>
+<script src="kundali-form.js"></script>
+<script src="report-view.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

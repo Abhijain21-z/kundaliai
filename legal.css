@@ -1,0 +1,55 @@
+/* कुंडली AI — static trust pages */
+.static-page .header-actions .btn{display:inline-flex}
+.static-page .nav{position:static;display:flex;flex-direction:row;gap:20px;background:none;border:0;padding:0;box-shadow:none;border-radius:0}
+.static-page .nav a{padding:0;border-radius:0}
+.static-page .nav a:hover{background:none}
+
+.legal-main{padding:34px 0 20px;position:relative;z-index:1}
+.legal-wrap{max-width:880px;margin:0 auto}
+.legal-head{padding:16px 0 22px;max-width:760px}
+.legal-head h1{font-size:clamp(28px,4.4vw,42px);text-wrap:balance}
+.legal-head p{color:#bdb0d6;font-size:14px;line-height:1.85;margin-top:10px;max-width:680px}
+.legal-meta{font-family:var(--hl);font-size:11px;color:#8f82aa;margin-top:12px;letter-spacing:.02em}
+.legal-card{padding:clamp(20px,4vw,38px);border-radius:22px}
+.legal-card h2{font-family:var(--hl);font-size:17.5px;font-weight:600;color:var(--gold-200);margin:30px 0 8px;padding-top:20px;border-top:1px solid var(--line);line-height:1.5}
+.legal-card h2:first-child{margin-top:0;padding-top:0;border-top:0}
+.legal-card h3{font-family:var(--hl);font-size:14px;font-weight:600;color:#f3ecff;margin:18px 0 6px}
+.legal-card p{font-family:var(--hl);font-size:13.5px;line-height:1.95;color:#cfc2e4;margin:9px 0}
+.legal-card ul,.legal-card ol{margin:10px 0;padding-left:20px;display:grid;gap:7px}
+.legal-card li{font-family:var(--hl);font-size:13px;line-height:1.9;color:#cfc2e4}
+.legal-card li::marker{color:var(--gold-400)}
+.legal-card a{color:var(--gold-300);text-decoration:underline;text-underline-offset:3px}
+.legal-card a:hover{color:var(--gold-200)}
+.legal-card strong{color:#fff;font-weight:600}
+.legal-note{border:1px solid rgba(245,194,66,.32);background:rgba(245,194,66,.055);border-radius:14px;padding:14px 16px;margin:16px 0}
+.legal-note p{margin:0;font-size:12.5px;color:#e8defa}
+.legal-toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.legal-toc a{font-family:var(--hl);font-size:11px;color:var(--gold-200);border:1px solid rgba(245,194,66,.28);background:rgba(245,194,66,.06);border-radius:999px;padding:7px 12px;text-decoration:none}
+.legal-toc a:hover{background:rgba(245,194,66,.13)}
+.legal-foot{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
+.legal-back{font-family:var(--hl);font-size:12px;color:var(--gold-300);display:inline-flex;align-items:center;min-height:44px;gap:6px}
+.legal-updated{font-family:var(--hl);font-size:10.5px;color:#8f82aa}
+
+/* 404 */
+.notfound{min-height:68vh;display:grid;place-items:center;padding:48px 0 20px;position:relative;z-index:1}
+.nf-card{width:100%;max-width:620px;text-align:center;padding:clamp(28px,6vw,48px)}
+.nf-code{font-family:var(--display);font-size:clamp(54px,12vw,92px);line-height:1;color:var(--gold-300);opacity:.9;display:block}
+.nf-card h1{font-size:clamp(24px,4vw,34px);margin-top:10px}
+.nf-card>p{font-family:var(--hl);font-size:13.5px;line-height:1.9;color:#bdb0d6;margin:12px auto 22px;max-width:440px}
+.nf-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.nf-links{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:22px;font-family:var(--hl);font-size:12px}
+.nf-links a{color:#b7aacd;border-bottom:1px solid rgba(245,194,66,.25);padding-bottom:2px}
+.nf-links a:hover{color:var(--gold-300)}
+
+@media(max-width:860px){
+  .static-page .nav{display:none}
+  .static-page .header-actions .btn{display:inline-flex}
+  .static-page .header-inner{gap:12px}
+}
+@media(max-width:560px){
+  .legal-main{padding-top:22px}
+  .legal-card{padding:18px}
+  .legal-card h2{font-size:16px;margin-top:26px;padding-top:18px}
+  .legal-card p,.legal-card li{font-size:12.5px}
+  .legal-foot{flex-direction:column;align-items:flex-start}
+}

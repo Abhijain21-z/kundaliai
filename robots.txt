@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://abhijain21-z.github.io/kundaliai/sitemap.xml

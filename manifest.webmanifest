@@ -1,0 +1,43 @@
+{
+  "name": "कुंडली AI — जन्म कुंडली, राशि व दशा",
+  "short_name": "कुंडली AI",
+  "description": "मुफ़्त जन्म कुंडली, राशि, नक्षत्र, ग्रह-दशा और 12 जीवन-क्षेत्रों का हिंदी विश्लेषण।",
+  "lang": "hi-IN",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b0618",
+  "theme_color": "#0b0618",
+  "categories": [
+    "lifestyle",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
